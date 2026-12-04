@@ -134,6 +134,17 @@ export function Sidebar({ open, onNewSession, onShowServer, onSignOut }: Sidebar
 					Open
 				</button>
 			</div>
+			<div className={styles.boardsHeader}>
+				<span className={styles.title}>Watches</span>
+				<button
+					type="button"
+					className="btn btn-ghost"
+					title="Open watches"
+					onClick={() => navigate("/watches")}
+				>
+					Open
+				</button>
+			</div>
 			<div className={styles.footer}>
 				<div className={styles.footerRow}>
 					<button type="button" className={styles.footerBtn} onClick={onShowServer}>

@@ -19,6 +19,8 @@ import { ResearchDetailPage } from "./pages/research-detail-page/research-detail
 import { ResearchPage } from "./pages/research-page/research-page.page.tsx";
 import { SessionPage } from "./pages/session-page/session-page.page.tsx";
 import { SettingsPage } from "./pages/settings-page/settings-page.page.tsx";
+import { WatchDetailPage } from "./pages/watch-detail-page/watch-detail-page.page.tsx";
+import { WatchesPage } from "./pages/watches-page/watches-page.page.tsx";
 
 export default function App() {
 	const [token, setToken] = useState<string | null>(() => getStoredToken());
@@ -92,6 +94,8 @@ export default function App() {
 							<Route path="boards/:boardId" element={<BoardPage />} />
 							<Route path="research" element={<ResearchPage />} />
 							<Route path="research/:id" element={<ResearchDetailPage />} />
+							<Route path="watches" element={<WatchesPage />} />
+							<Route path="watches/:id" element={<WatchDetailPage />} />
 							<Route path="settings" element={<SettingsPage token={token} />} />
 							<Route path="*" element={<Navigate to="/" replace />} />
 						</Routes>
